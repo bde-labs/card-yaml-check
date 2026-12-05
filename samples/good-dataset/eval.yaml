@@ -1,0 +1,7 @@
+name: Synthetic benchmark
+description: Synthetic evaluation
+tasks:
+  - id: t1
+    split: test
+leaderboard:
+  base_models_only: true
