@@ -1,0 +1,10 @@
+name: Synthetic benchmark
+description: Synthetic evaluation
+evaluation_framework: inspect-ai
+field_spec:
+  input: question
+  target: answer
+  choices: options
+scores: [accuracy]
+tasks:
+  - id: t1
