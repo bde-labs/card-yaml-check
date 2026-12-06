@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "card-yaml-check"
+version = "0.1.0"
+description = "Offline validator for synthetic Hugging Face model and dataset card YAML front matter and eval files."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["model-card", "dataset-card", "yaml", "front-matter", "huggingface", "lint", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+card-yaml-check = "card_yaml_check.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/card-yaml-check"
+Repository = "https://github.com/bde-labs/card-yaml-check"
+Issues = "https://github.com/bde-labs/card-yaml-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["card_yaml_check*"]
